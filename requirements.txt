@@ -1,0 +1,11 @@
+rich>=13.7.0
+python-dotenv>=1.0.0
+
+# anthropic is NOT a runtime dependency of RedTeam Crucible itself — every agent in
+# this system is a native Claude Code subagent, not a direct API caller.
+# It's listed here only so engine/ stays forward-compatible if you later
+# add a standalone (non-Claude-Code) automation path that needs it.
+anthropic>=0.40.0
+matplotlib>=3.8.0
+weasyprint>=62.0
+markdown>=3.5.0

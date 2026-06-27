@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+engine/memory/memory.json
+outputs/*.pdf
+outputs/*.md
+logs/*.log
+!outputs/.gitkeep
+!logs/.gitkeep
